@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/montserrat/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/montserrat/Montserrat-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/montserrat/Montserrat-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/montserrat/Montserrat-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("/fonts/montserrat/Montserrat-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-serif: "Times New Roman", Times, Georgia, serif;
+
+  --color-ivory: #FFFAF7;
+  --color-accent: #F36B16;
+  --color-peach: #FFE1CE;
+  --color-ink: #111111;
+  --color-border-warm: #E8DFD8;
+}
+
+@layer base {
+  html {
+    background-color: #FFFAF7;
+    color: #111111;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+  }
+
+  body {
+    background-color: #FFFAF7;
+    color: #111111;
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+  }
+}
+
+/* Warm ivory canvas with soft radial orange top-right atmospheric glow */
+.hero-canvas-bg {
+  background:
+    radial-gradient(
+      ellipse 64% 58% at 100% 2%,
+      rgba(243, 107, 22, 0.36) 0%,
+      rgba(255, 165, 104, 0.24) 26%,
+      rgba(255, 225, 206, 0.16) 50%,
+      rgba(255, 250, 247, 0) 76%
+    ),
+    radial-gradient(
+      circle at 76% 44%,
+      rgba(255, 185, 138, 0.16) 0%,
+      rgba(255, 250, 247, 0) 58%
+    ),
+    #FFFAF7;
+}
+
+/* Hero campus photograph: seamless left horizontal ivory blend, crisp right & roof */
+.hero-building-mask {
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 0.35) 10%,
+    rgba(0, 0, 0, 0.85) 22%,
+    black 34%,
+    black 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(0, 0, 0, 0.35) 10%,
+    rgba(0, 0, 0, 0.85) 22%,
+    black 34%,
+    black 100%
+  );
+}
+
+/* Subtle diagonal editorial base line for hero building matching reference */
+.hero-building-clip {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 92%);
+}
+
+/* Editorial lightbulb card soft peach gradient */
+.ideas-card-bg {
+  background: linear-gradient(135deg, #FFEDE0 0%, #FFD6B8 52%, #FFC296 100%);
+}
+
+/* Bottom-right warm glow sweep behind footer */
+.footer-glow-bg {
+  background:
+    radial-gradient(
+      ellipse 46% 88% at 100% 100%,
+      rgba(243, 107, 22, 0.34) 0%,
+      rgba(255, 168, 110, 0.20) 38%,
+      rgba(255, 225, 206, 0.10) 62%,
+      rgba(255, 250, 247, 0) 84%
+    ),
+    #FFFAF7;
+}
