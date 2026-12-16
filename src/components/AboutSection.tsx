@@ -1,12 +1,9 @@
-import { ScrollReveal } from './ScrollReveal';
-import { SectionLabel } from './SectionLabel';
+import { ScrollReveal } from "./ScrollReveal";
+import { SectionLabel } from "./SectionLabel";
 
 export function AboutSection() {
   return (
-    <section
-      id="about"
-      className="scroll-mt-8 py-14 sm:py-20 lg:py-24"
-    >
+    <section id="about" className="scroll-mt-8 py-14 sm:py-20 lg:py-24">
       <div className="mx-auto max-w-[1240px] px-5 sm:px-8 lg:px-10">
         <ScrollReveal>
           <SectionLabel label="ABOUT" />
@@ -27,9 +24,9 @@ export function AboutSection() {
           {/* Right Editorial Paragraph */}
           <ScrollReveal delay={0.22} className="lg:col-span-6 lg:pl-6">
             <p className="max-w-[520px] font-sans text-[15.5px] font-medium leading-[1.7] text-[#1F1F1F] sm:text-[17px]">
-              Startup Sengal is E-Cell&apos;s flagship hackathon that brings
-              together bright minds from across SRM SEAD to ideate,
-              innovate and create solutions for tomorrow — all in just 24 hours.
+              Startup Sengal is e-Cell&apos;s flagship hackathon that brings
+              together bright minds from across SRM SEAD to ideate, innovate and
+              create solutions for tomorrow; all in just 24 hours.
             </p>
           </ScrollReveal>
         </div>

@@ -1,12 +1,12 @@
-export const DEVFOLIO_URL = 'https://startup-sengal.devfolio.co/';
+export const DEVFOLIO_URL = "https://startup-sengal.devfolio.co/";
 
 export const NAV_LINKS = [
-  { label: 'About', href: '#about' },
-  { label: 'Event Flow', href: '#event-flow' },
-  { label: 'Themes', href: '#themes' },
-  { label: 'Rewards', href: '#rewards' },
-  { label: 'FAQ', href: '#faq' },
-  { label: 'Contact', href: '#contact' },
+  { label: "About", href: "#about" },
+  { label: "Event Flow", href: "#event-flow" },
+  { label: "Themes", href: "#themes" },
+  { label: "Rewards", href: "#rewards" },
+  { label: "FAQ", href: "#faq" },
+  { label: "Contact", href: "#contact" },
 ] as const;
 
 export interface EventStage {
@@ -17,34 +17,34 @@ export interface EventStage {
 
 export const EVENT_STAGES: EventStage[] = [
   {
-    number: '01',
-    title: 'Ideation',
-    description: 'Turn ideas into impactful solutions',
+    number: "01",
+    title: "Ideation",
+    description: "Turn ideas into impactful solutions",
   },
   {
-    number: '02',
-    title: 'Development',
-    description: 'Build and innovate',
+    number: "02",
+    title: "Development",
+    description: "Build and innovate",
   },
   {
-    number: '03',
-    title: 'Presentation',
-    description: 'Pitch your idea',
+    number: "03",
+    title: "Presentation",
+    description: "Pitch your idea",
   },
   {
-    number: '04',
-    title: 'Winners',
-    description: 'Get recognised!',
+    number: "04",
+    title: "Winners",
+    description: "Get recognised!",
   },
 ];
 
 export const THEMES = [
-  'Technology',
-  'Healthcare',
-  'Education',
-  'Sustainability',
-  'Fintech',
-  'and more...',
+  "Technology",
+  "Healthcare",
+  "Education",
+  "Sustainability",
+  "Fintech",
+  "and more...",
 ] as const;
 
 export interface RewardTier {
@@ -55,19 +55,19 @@ export interface RewardTier {
 
 export const REWARDS: RewardTier[] = [
   {
-    label: '1st Prize',
-    image: '/assets/images/trophy-gold.png',
-    alt: 'Gold trophy for 1st Prize',
+    label: "1st Prize",
+    image: "/assets/images/trophy-gold.png",
+    alt: "Gold trophy for 1st Prize",
   },
   {
-    label: '2nd Prize',
-    image: '/assets/images/trophy-silver.png',
-    alt: 'Silver trophy for 2nd Prize',
+    label: "2nd Prize",
+    image: "/assets/images/trophy-silver.png",
+    alt: "Silver trophy for 2nd Prize",
   },
   {
-    label: '3rd Prize',
-    image: '/assets/images/trophy-bronze.png',
-    alt: 'Bronze trophy for 3rd Prize',
+    label: "3rd Prize",
+    image: "/assets/images/trophy-bronze.png",
+    alt: "Bronze trophy for 3rd Prize",
   },
 ];
 
@@ -78,37 +78,37 @@ export interface FaqItem {
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'What is Startup Sengal?',
+    question: "What is Startup Sengal?",
     answer:
-      "Startup Sengal is SRM E-Cell's flagship 24-hour on-campus hackathon for SRM SEAD at SRM IST – Ramapuram. Student innovators come together to brainstorm, build working prototypes, and pitch scalable startup solutions across real-world domains.",
+      "Startup Sengal is SRM e-Cell's flagship 24-hour on-campus hackathon for SRM SEAD, Ramapuram, occuring on the first week of January 2027. Student innovators come together to brainstorm, build working prototypes, and pitch scalable startup solutions across real-world domains.",
   },
   {
-    question: 'Who can participate?',
+    question: "Who can participate?",
     answer:
-      'Startup Sengal is exclusively open to undergraduate and postgraduate students from SRM SEAD across all years of study.',
+      "Startup Sengal is exclusively open to undergraduate students from SRM SEAD across all years of study. Participants must be from the Chennai Ramapuram campus and belong to SRM SEAD college.",
   },
   {
-    question: 'Is there a registration fee?',
+    question: "Is there a registration fee?",
     answer:
-      'No, registration is completely free for all eligible SRM SEAD students. Simply submit your team application through our official Devfolio page before the deadline.',
+      "No, registration is completely free for all eligible SRM SEAD students. Simply submit your team application through our official Devfolio page before the deadline.",
   },
   {
-    question: 'Can I participate as a team?',
+    question: "Can I participate as a team?",
     answer:
-      'Yes! Participants can compete in teams of 2 to 4 members. Interdisciplinary teams combining engineering, design, and business perspectives are strongly encouraged.',
+      "Yes! Participants can compete in teams of 2 to 4 members. Interdisciplinary teams combining engineering, design, and business perspectives are strongly encouraged.",
   },
   {
-    question: 'What happens after registration?',
+    question: "What happens after registration?",
     answer:
-      'Once your team registers on Devfolio, our organising committee will review your submission and send confirmation emails with the detailed 24-hour schedule, mentorship slots, and Geetham Auditorium check-in guidelines.',
+      "Once your team registers on Devfolio, our organising committee will review your submission and send confirmation emails with the detailed 24-hour schedule, mentorship slots, and Geetham Auditorium check-in guidelines.",
   },
 ];
 
 export const SOCIAL_LINKS = {
-  email: 'ecell@srmist.edu.in',
-  instagramHandle: '@ecell_srm',
-  instagramUrl: 'https://www.instagram.com/ecell_srm/',
-  linkedinUrl: 'https://www.linkedin.com/company/ecell-srm-ramapuram/',
-  youtubeUrl: 'https://www.youtube.com/@ecellsrmramapuram',
-  xUrl: 'https://x.com/ecell_srm',
+  email: "ecell@srmrmp.edu.in",
+  instagramHandle: "@ecell_srmrmp",
+  contactNumber: "+91 94268 65978",
+  instagramUrl: "https://www.instagram.com/ecell_srmrmp/",
+  linkedinUrl: "https://www.linkedin.com/company/ecellsrmrmp/",
+  websiteUrl: "https://ecell.srmrmp.edu.in/",
 } as const;

@@ -1,6 +1,13 @@
-import { ExternalLink, Instagram, Linkedin, Mail, Youtube } from 'lucide-react';
-import { DEVFOLIO_URL, SOCIAL_LINKS } from '../data/hackathonData';
-import { ScrollReveal } from './ScrollReveal';
+import {
+  ExternalLink,
+  Instagram,
+  Linkedin,
+  Mail,
+  Globe,
+  Phone,
+} from "lucide-react";
+import { DEVFOLIO_URL, SOCIAL_LINKS } from "../data/hackathonData";
+import { ScrollReveal } from "./ScrollReveal";
 
 function XBrandIcon({ className }: { className?: string }) {
   return (
@@ -27,7 +34,7 @@ export function FooterSection() {
         className="pointer-events-none absolute bottom-0 right-0 z-0 h-[340px] w-[420px] sm:h-[420px] sm:w-[540px]"
         style={{
           background:
-            'radial-gradient(ellipse 85% 85% at 100% 100%, rgba(243, 107, 22, 0.78) 0%, rgba(255, 150, 80, 0.45) 36%, rgba(255, 225, 206, 0.18) 64%, rgba(255, 250, 247, 0) 92%)',
+            "radial-gradient(ellipse 85% 85% at 100% 100%, rgba(243, 107, 22, 0.78) 0%, rgba(255, 150, 80, 0.45) 36%, rgba(255, 225, 206, 0.18) 64%, rgba(255, 250, 247, 0) 92%)",
         }}
       />
 
@@ -48,17 +55,23 @@ export function FooterSection() {
                 href={`mailto:${SOCIAL_LINKS.email}`}
                 className="flex w-fit max-w-full items-center gap-2.5 break-all transition-colors hover:text-[#F36B16]"
               >
-                <Mail className="h-[18px] w-[18px] shrink-0 text-[#111111]" strokeWidth={1.9} />
+                <Mail
+                  className="h-[18px] w-[18px] shrink-0 text-[#111111]"
+                  strokeWidth={1.9}
+                />
                 <span>{SOCIAL_LINKS.email}</span>
               </a>
               <a
-                href={SOCIAL_LINKS.instagramUrl}
+                href={`tel:${SOCIAL_LINKS.contactNumber}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex w-fit items-center gap-2.5 transition-colors hover:text-[#F36B16]"
               >
-                <Instagram className="h-[18px] w-[18px] shrink-0 text-[#111111]" strokeWidth={1.9} />
-                <span>{SOCIAL_LINKS.instagramHandle}</span>
+                <Phone
+                  className="h-[18px] w-[18px] shrink-0 text-[#111111]"
+                  strokeWidth={1.9}
+                />
+                <span>{SOCIAL_LINKS.contactNumber}</span>
               </a>
             </div>
           </div>
@@ -74,7 +87,7 @@ export function FooterSection() {
                 href={SOCIAL_LINKS.instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow SRM E-Cell on Instagram"
+                aria-label="Follow SRM e-Cell on Instagram"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#111111] text-[#FFFAF7] transition-colors duration-150 hover:bg-[#F36B16] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16]"
               >
                 <Instagram className="h-[18px] w-[18px]" strokeWidth={2} />
@@ -84,30 +97,20 @@ export function FooterSection() {
                 href={SOCIAL_LINKS.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow SRM E-Cell on LinkedIn"
+                aria-label="Follow SRM e-Cell on LinkedIn"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#111111] text-[#FFFAF7] transition-colors duration-150 hover:bg-[#F36B16] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16]"
               >
                 <Linkedin className="h-[18px] w-[18px]" strokeWidth={2} />
               </a>
 
               <a
-                href={SOCIAL_LINKS.youtubeUrl}
+                href={SOCIAL_LINKS.websiteUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Follow SRM E-Cell on YouTube"
+                aria-label="Visit SRM e-Cell Website"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#111111] text-[#FFFAF7] transition-colors duration-150 hover:bg-[#F36B16] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16]"
               >
-                <Youtube className="h-[18px] w-[18px]" strokeWidth={2} />
-              </a>
-
-              <a
-                href={SOCIAL_LINKS.xUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Follow SRM E-Cell on X"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-[#111111] text-[#FFFAF7] transition-colors duration-150 hover:bg-[#F36B16] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16]"
-              >
-                <XBrandIcon className="h-4 w-4" />
+                <Globe className="h-[18px] w-[18px]" strokeWidth={2} />
               </a>
             </div>
           </div>
@@ -131,8 +134,8 @@ export function FooterSection() {
       <div className="border-t border-[#E6DDD6]/90">
         <div className="relative z-10 mx-auto max-w-[1240px] px-5 py-5 text-center sm:px-8 lg:px-10">
           <p className="text-[12.5px] font-medium text-[#2E2A28]">
-            &copy; 2026 Startup Sengal | SRM SEAD, SRM IST – Ramapuram. All rights
-            reserved.
+            &copy; 2026 Startup Sengal | SRM SEAD, SRM IST – Ramapuram. All
+            rights reserved.
           </p>
         </div>
       </div>

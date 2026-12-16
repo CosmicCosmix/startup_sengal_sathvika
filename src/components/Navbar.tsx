@@ -1,6 +1,6 @@
-import { useEffect, useState } from 'react';
-import { ArrowRight, Menu, X } from 'lucide-react';
-import { DEVFOLIO_URL, NAV_LINKS } from '../data/hackathonData';
+import { useEffect, useState } from "react";
+import { ArrowRight, Menu, X } from "lucide-react";
+import { DEVFOLIO_URL, NAV_LINKS } from "../data/hackathonData";
 
 export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -8,12 +8,12 @@ export function Navbar() {
   useEffect(() => {
     if (!mobileMenuOpen) return;
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
+      if (e.key === "Escape") {
         setMobileMenuOpen(false);
       }
     };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
   }, [mobileMenuOpen]);
 
   return (
@@ -22,12 +22,12 @@ export function Navbar() {
         {/* Left: Official Logos Lockup */}
         <a
           href="#"
-          aria-label="Startup Sengal — SRM E-Cell, R Shivakumar Research Foundation, SRM SEAD"
+          aria-label="Startup Sengal — SRM e-Cell, R Shivakumar Research Foundation, SRM SEAD"
           className="flex min-w-0 shrink items-center gap-1.5 sm:gap-3 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F36B16]"
         >
           <img
             src="/assets/images/logo-ecell.png?v=2"
-            alt="SRM E-Cell logo"
+            alt="SRM e-Cell logo"
             className="h-5 w-auto shrink-0 object-contain sm:h-9 xl:h-10"
           />
           <span
@@ -91,10 +91,16 @@ export function Navbar() {
             type="button"
             onClick={() => setMobileMenuOpen((prev) => !prev)}
             aria-expanded={mobileMenuOpen}
-            aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-label={
+              mobileMenuOpen ? "Close navigation menu" : "Open navigation menu"
+            }
             className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#E5DAD2] bg-[#FFFAF7]/80 text-[#111111] transition-colors hover:border-[#F36B16] hover:text-[#F36B16] xl:hidden"
           >
-            {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {mobileMenuOpen ? (
+              <X className="h-5 w-5" />
+            ) : (
+              <Menu className="h-5 w-5" />
+            )}
           </button>
         </div>
       </div>

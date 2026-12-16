@@ -1,6 +1,6 @@
 {
-  "name": "Startup Sengal — 24-Hour Hackathon | SRM E-Cell",
-  "description": "Startup Sengal is a 24-hour hackathon organised by SRM E-Cell, SRM IST – Ramapuram (SEAD), where ideas turn into impact.",
+  "name": "Startup Sengal — 24-Hour Hackathon | SRM e-Cell",
+  "description": "Startup Sengal is a 24-hour hackathon organised by SRM e-Cell, SRM IST – Ramapuram (SEAD), where ideas turn into impact.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

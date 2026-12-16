@@ -1,8 +1,8 @@
-import { ArrowRight, Calendar, MapPin } from 'lucide-react';
-import { DEVFOLIO_URL } from '../data/hackathonData';
-import { ScrollReveal } from './ScrollReveal';
+import { ArrowRight, Calendar, MapPin } from "lucide-react";
+import { DEVFOLIO_URL } from "../data/hackathonData";
+import { ScrollReveal } from "./ScrollReveal";
 
-const CAMPUS_IMAGE_SRC = '/assets/images/srm-campus-hero.webp';
+const CAMPUS_IMAGE_SRC = "/assets/images/srm-campus-hero.webp";
 
 function FourPointSparkle({ className }: { className?: string }) {
   return (
@@ -56,7 +56,7 @@ export function Hero() {
         className="pointer-events-none absolute -top-16 right-0 z-0 h-[560px] w-[64%] opacity-95"
         style={{
           background:
-            'radial-gradient(ellipse 68% 66% at 88% 22%, rgba(243, 107, 22, 0.30) 0%, rgba(255, 188, 145, 0.24) 38%, rgba(255, 250, 247, 0) 75%)',
+            "radial-gradient(ellipse 68% 66% at 88% 22%, rgba(243, 107, 22, 0.30) 0%, rgba(255, 188, 145, 0.24) 38%, rgba(255, 250, 247, 0) 75%)",
         }}
       />
 
@@ -71,7 +71,7 @@ export function Hero() {
           className="absolute bottom-[6%] right-[4%] z-0 h-[78%] w-[82%] rounded-full"
           style={{
             background:
-              'radial-gradient(circle at 60% 42%, rgba(255, 178, 128, 0.24) 0%, rgba(255, 225, 206, 0.14) 48%, rgba(255, 250, 247, 0) 76%)',
+              "radial-gradient(circle at 60% 42%, rgba(255, 178, 128, 0.24) 0%, rgba(255, 225, 206, 0.14) 48%, rgba(255, 250, 247, 0) 76%)",
           }}
         />
 
@@ -106,6 +106,7 @@ export function Hero() {
             <h1 className="mt-4 font-sans text-[clamp(2.75rem,12vw,3.5rem)] font-extrabold leading-[0.94] tracking-[-0.035em] sm:text-[4.75rem] lg:text-[5.5rem]">
               <span className="block text-[#0A0A0A]">Startup</span>
               <span className="block text-[#F36B16]">Sengal</span>
+              <span className="block text-[#0A0A0A]">2027</span>
             </h1>
 
             {/* Editorial Italic Tagline */}
@@ -120,15 +121,18 @@ export function Hero() {
           {/* Supporting Description */}
           <ScrollReveal delay={0.14}>
             <p className="max-w-[405px] font-sans text-[15.5px] font-medium leading-[1.6] text-[#1D1D1D] sm:text-[16.5px]">
-              A 24-hour hackathon exclusively for SRM SEAD, where ideas turn
-              into impact.
+              A 24-hour hackathon exclusively for SRM IST SEAD, for the students
+              of Chennai Ramapuram campus, where ideas turn into impact.
             </p>
           </ScrollReveal>
 
           {/* Event Details Metadata Row */}
           <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 text-[13.5px] font-semibold text-[#111111] sm:text-[14px]">
             <div className="flex items-center gap-2 whitespace-nowrap">
-              <Calendar className="h-[18px] w-[18px] shrink-0 text-[#111111]" strokeWidth={2} />
+              <Calendar
+                className="h-[18px] w-[18px] shrink-0 text-[#111111]"
+                strokeWidth={2}
+              />
               <span>First Week of January</span>
             </div>
             <span
@@ -167,7 +171,7 @@ export function Hero() {
           className="pointer-events-none absolute inset-0 z-0"
           style={{
             background:
-              'radial-gradient(circle at 60% 50%, rgba(243, 107, 22, 0.46) 0%, rgba(255, 158, 92, 0.36) 34%, rgba(255, 210, 178, 0.22) 58%, rgba(255, 250, 247, 0) 80%)',
+              "radial-gradient(circle at 60% 50%, rgba(243, 107, 22, 0.46) 0%, rgba(255, 158, 92, 0.36) 34%, rgba(255, 210, 178, 0.22) 58%, rgba(255, 250, 247, 0) 80%)",
           }}
         />
 

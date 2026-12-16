@@ -1,10 +1,10 @@
-import { useState } from 'react';
-import { MapPin, Minus, Plus } from 'lucide-react';
-import { FAQ_ITEMS } from '../data/hackathonData';
-import { ScrollReveal } from './ScrollReveal';
-import { SectionLabel } from './SectionLabel';
+import { useState } from "react";
+import { MapPin, Minus, Plus } from "lucide-react";
+import { FAQ_ITEMS } from "../data/hackathonData";
+import { ScrollReveal } from "./ScrollReveal";
+import { SectionLabel } from "./SectionLabel";
 
-const VENUE_IMAGE_SRC = '/assets/images/geetham-auditorium.webp';
+const VENUE_IMAGE_SRC = "/assets/images/geetham-auditorium.webp";
 
 export function VenueFaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -36,9 +36,7 @@ export function VenueFaqSection() {
                   strokeWidth={1.75}
                 />
                 <p className="font-sans text-[15.5px] font-semibold leading-[1.45] text-[#111111] sm:text-[17px]">
-                  Geetham Auditorium,
-                  <br />
-                  SRM IST – Ramapuram
+                  Geetham Auditorium, SRM University, Chennai Ramapuram
                 </p>
               </div>
             </ScrollReveal>
@@ -50,7 +48,7 @@ export function VenueFaqSection() {
                 className="pointer-events-none absolute -right-4 -top-6 z-0 h-44 w-44 rounded-full opacity-75"
                 style={{
                   background:
-                    'radial-gradient(circle, rgba(255, 168, 108, 0.36) 0%, rgba(255, 225, 206, 0.16) 55%, rgba(255, 250, 247, 0) 78%)',
+                    "radial-gradient(circle, rgba(255, 168, 108, 0.36) 0%, rgba(255, 225, 206, 0.16) 55%, rgba(255, 250, 247, 0) 78%)",
                 }}
               />
               <div className="relative z-10 overflow-hidden rounded-[14px] border border-[#E8DFD8] bg-[#F5EDE6]">
@@ -66,10 +64,7 @@ export function VenueFaqSection() {
           </div>
 
           {/* Right Column: FAQ */}
-          <div
-            id="faq"
-            className="scroll-mt-8 lg:col-span-6 lg:pl-12 xl:pl-14"
-          >
+          <div id="faq" className="scroll-mt-8 lg:col-span-6 lg:pl-12 xl:pl-14">
             <ScrollReveal delay={0.08}>
               <SectionLabel label="FAQ" />
 
@@ -102,7 +97,10 @@ export function VenueFaqSection() {
                         aria-hidden="true"
                       >
                         {isOpen ? (
-                          <Minus className="h-4 w-4 text-[#F36B16]" strokeWidth={2.25} />
+                          <Minus
+                            className="h-4 w-4 text-[#F36B16]"
+                            strokeWidth={2.25}
+                          />
                         ) : (
                           <Plus className="h-4 w-4" strokeWidth={2.25} />
                         )}
