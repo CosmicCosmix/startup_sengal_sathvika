@@ -77,15 +77,12 @@ export function Navbar() {
 
         {/* Right: Primary Register CTA + Mobile Toggle */}
         <div className="flex shrink-0 items-center gap-3">
-          <a
-            href={DEVFOLIO_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-[#0A0A0A] px-5 py-2.5 text-[13px] font-semibold text-white transition-colors duration-150 hover:bg-[#F36B16] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16] sm:inline-flex"
-          >
-            <span>Register Now</span>
-            <ArrowRight className="h-3.5 w-3.5" strokeWidth={2.25} />
-          </a>
+          <div
+            className="apply-button"
+            data-hackathon-slug="startup-sengal-2026"
+            data-button-theme="dark-inverted"
+            style={{ height: "44px", width: "312px" }}
+          ></div>
 
           <button
             type="button"
@@ -119,16 +116,12 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
-            <a
-              href={DEVFOLIO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => setMobileMenuOpen(false)}
-              className="mt-2 inline-flex w-fit items-center gap-2 rounded-full bg-[#0A0A0A] px-6 py-2.5 text-[13.5px] font-semibold text-white transition-colors hover:bg-[#F36B16]"
-            >
-              <span>Register Now</span>
-              <ArrowRight className="h-4 w-4" strokeWidth={2.25} />
-            </a>
+            <div
+              className="apply-button"
+              data-hackathon-slug="startup-sengal-2026"
+              data-button-theme="light"
+              style={{ height: "44px", width: "312px" }}
+            ></div>
           </nav>
         </div>
       )}

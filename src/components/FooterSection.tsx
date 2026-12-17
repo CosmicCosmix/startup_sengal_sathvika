@@ -115,17 +115,14 @@ export function FooterSection() {
             </div>
           </div>
 
-          {/* Column 3: Devfolio External Link */}
+          {/* Primary Orange Register Now Button */}
           <div className="flex md:col-span-4 md:justify-end md:pl-8">
-            <a
-              href={DEVFOLIO_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full border border-[#594E47] bg-[#FFFAF7]/70 px-7 py-3.5 text-[14.5px] font-bold text-[#111111] transition-colors duration-150 hover:border-[#F36B16] hover:bg-[#F36B16] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16]"
-            >
-              <ExternalLink className="h-4 w-4 shrink-0" strokeWidth={2.2} />
-              <span>Visit Devfolio Page</span>
-            </a>
+            <div
+              className="apply-button"
+              data-hackathon-slug="startup-sengal-2026"
+              data-button-theme="dark"
+              style={{ height: "44px", width: "312px" }}
+            ></div>
           </div>
         </div>
       </ScrollReveal>

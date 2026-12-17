@@ -1,4 +1,4 @@
-import { ArrowRight, Calendar, MapPin } from "lucide-react";
+import { ArrowRight, Calendar, MapPin, ExternalLink } from "lucide-react";
 import { DEVFOLIO_URL } from "../data/hackathonData";
 import { ScrollReveal } from "./ScrollReveal";
 
@@ -148,16 +148,16 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Primary Orange Register Now Button */}
+          {/* Column 3: Devfolio External Link */}
           <div className="mt-8">
             <a
               href={DEVFOLIO_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full bg-[#F36B16] px-8 py-3.5 text-[15px] font-semibold text-white transition-colors duration-150 hover:bg-[#DC5D0E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16]"
+              className="inline-flex items-center gap-2.5 whitespace-nowrap rounded-full border border-[#594E47] bg-[#FFFAF7]/70 px-7 py-3.5 text-[14.5px] font-bold text-[#111111] transition-colors duration-150 hover:border-[#F36B16] hover:bg-[#F36B16] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F36B16]"
             >
-              <span>Register Now</span>
-              <ArrowRight className="h-4 w-4" strokeWidth={2.25} />
+              <ExternalLink className="h-4 w-4 shrink-0" strokeWidth={2.2} />
+              <span>Visit Devfolio Page</span>
             </a>
           </div>
         </div>
