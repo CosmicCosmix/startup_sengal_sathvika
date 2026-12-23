@@ -49,6 +49,7 @@ export const THEMES = [
 
 export interface RewardTier {
   label: string;
+  amount: string;
   image: string;
   alt: string;
 }
@@ -56,20 +57,26 @@ export interface RewardTier {
 export const REWARDS: RewardTier[] = [
   {
     label: "1st Prize",
+    amount: "₹10,000/-",
     image: "/assets/images/trophy-gold.png",
     alt: "Gold trophy for 1st Prize",
   },
   {
     label: "2nd Prize",
+    amount: "₹7,500/-",
     image: "/assets/images/trophy-silver.png",
     alt: "Silver trophy for 2nd Prize",
   },
   {
     label: "3rd Prize",
+    amount: "₹5,000/-",
     image: "/assets/images/trophy-bronze.png",
     alt: "Bronze trophy for 3rd Prize",
   },
 ];
+
+export const INCUBATION_HIGHLIGHT =
+  "Top 20 teams will be incubated within the incubation center.";
 
 export interface FaqItem {
   question: string;

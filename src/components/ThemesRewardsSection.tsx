@@ -1,4 +1,4 @@
-import { REWARDS, THEMES } from '../data/hackathonData';
+import { INCUBATION_HIGHLIGHT, REWARDS, THEMES } from '../data/hackathonData';
 import { ScrollReveal } from './ScrollReveal';
 import { SectionLabel } from './SectionLabel';
 
@@ -72,8 +72,20 @@ export function ThemesRewardsSection() {
                   <span className="mt-2.5 font-sans text-[12.5px] font-bold text-[#111111] sm:mt-3 sm:text-[15px]">
                     {reward.label}
                   </span>
+                  <span className="mt-1 font-sans text-[14px] font-extrabold text-[#F36B16] sm:text-[18px]">
+                    {reward.amount}
+                  </span>
                 </div>
               ))}
+            </ScrollReveal>
+
+            {/* Incubation Highlight */}
+            <ScrollReveal delay={0.24} className="mt-4 sm:mt-5">
+              <div className="rounded-[14px] border border-[#E8DFD8] bg-[#EFEBE7]/75 px-4 py-3.5 sm:px-5">
+                <p className="text-[13.5px] font-semibold leading-snug text-[#111111] sm:text-[14.5px]">
+                  {INCUBATION_HIGHLIGHT}
+                </p>
+              </div>
             </ScrollReveal>
           </div>
         </div>
