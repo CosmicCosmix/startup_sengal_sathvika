@@ -104,7 +104,7 @@ export function Hero() {
           {/* Main Display Heading */}
           <ScrollReveal delay={0.05}>
             <h1 className="mt-4 font-sans text-[clamp(2.75rem,12vw,3.5rem)] font-extrabold leading-[0.94] tracking-[-0.035em] sm:text-[4.75rem] lg:text-[5.5rem]">
-              <span className="block text-[#0A0A0A]">Startu</span>
+              <span className="block text-[#0A0A0A]">Startup</span>
               <span className="block text-[#F36B16]">Sengal</span>
               <span className="block text-[#0A0A0A]">2027</span>
             </h1>
